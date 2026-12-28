@@ -1,6 +1,18 @@
 # Skate Crazy Enhancer
 
-An enhancer for the ZX Spectrum Next of the Spectrum game Skate Crazy, by Gremlin Graphics, with 256-colour pictures, backdrops, and scrolling at 50 pictures a second. The game plays as the original does. It is the championship, the second part of Skate Crazy. The first part, the car park, is another program and is not in this one.
+An enhancer for the ZX Spectrum Next of the Spectrum game Skate Crazy, by Gremlin Graphics, with 256-colour pictures, backdrops, and scrolling at 50 pictures a second. The game plays as the original does. It is the championship, the second part of Skate Crazy. The first part, the car park, is another program and is not in this one. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
+
+<img src="docs/screenshots/shops.png" width="256" height="192" alt="Crates fall in the shops"> <img src="docs/screenshots/roadworks.png" width="256" height="192" alt="The skater above a workman in the roadworks"> <img src="docs/screenshots/park.png" width="256" height="192" alt="A balloon gives 1000 points beside the slide in the park">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Skate Crazy Enhancer](https://spun.nextbestnetwork.com/catalogue/zw6wzo). On a Next with SPUN:
+
+```
+.spun get zw6wzo
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/zw6wzo/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/skate_crazy](https://www.stalepixels.com/dev/spooge/skate_crazy/).
 
 ## Start it
 
