@@ -1,0 +1,6 @@
+../../lib/gitinit2gameshit/src/copper/sp_copper_load.c
+../../lib/gitinit2gameshit/src/copper/sp_copper_mode.c
+view.c
+world.c
+panel.c
+tile16.asm
